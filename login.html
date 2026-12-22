@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskPro - Iniciar Sesión</title>
+    <link rel="stylesheet" href="styleslogin.css">
+</head>
+<body>
+
+    <!-- ZONA IZQUIERDA -->
+    <aside class="zone-title">
+        <div class="brand">
+            <img src="img/logo.png" class="logo" alt="Logo de TaskPro">
+        </div>
+
+        <div class="hero-copy">
+            <h1>
+                Organiza tus tareas<br>
+                logra tus <span class="highlight">metas</span>
+            </h1>
+            <p>
+                Convierte tus tareas en logros y<br>
+                descubre tu mejor versión.
+            </p>
+        </div>
+    </aside>
+
+    <!-- ZONA DERECHA (LOGIN) -->
+    <main class="login">
+        <div class="card">
+            <div class="card-header">
+                <!-- Corona decorativa -->
+                <svg class="crown-icon" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"/>
+                </svg>
+                <h2><span class="star-badge">★</span> Iniciar Sesión</h2>
+                <p class="subtitle">Bienvenido de nuevo, bro 👋</p>
+            </div>
+
+            <form id="login-form">
+                <div class="input-group">
+                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="4" width="20" height="16" rx="2"/>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                    <input type="email" name="email" id="email" placeholder="Correo electrónico" required>
+                </div>
+
+                <div class="input-group">
+                    <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                    </svg>
+                    <input type="password" name="password" id="password" placeholder="Contraseña" required>
+                    <button type="button" class="toggle-pass" aria-label="Mostrar contraseña">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/>
+                            <path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68"/>
+                            <path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61"/>
+                            <line x1="2" y1="2" x2="22" y2="22"/>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" checked>
+                        <span>Recordarme</span>
+                    </label>
+                    <a href="#" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                </div>
+
+                <button type="submit" class="btn-primary">
+                    Iniciar Sesión <span>→</span>
+                    
+                </button>
+            </form>
+
+            <div class="divider">
+                <span>o continúa con</span>
+            </div>
+
+            <div class="social-buttons">
+                <button type="button" class="btn-social" aria-label="Continuar con Google">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path fill="#EA4335" d="M12 5c1.6 0 3 .6 4.1 1.7l3.1-3.1C17.3 1.8 14.8 1 12 1 7.4 1 3.5 3.6 1.6 7.4l3.7 2.8C6.2 7.2 8.9 5 12 5z"/>
+                        <path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.7-.2-2.5H12v4.8h6.5c-.3 1.5-1.1 2.8-2.4 3.6l3.7 2.9c2.2-2 3.7-5 3.7-8.8z"/>
+                        <path fill="#FBBC05" d="M5.3 14.8c-.2-.7-.4-1.5-.4-2.3s.2-1.6.4-2.3L1.6 7.4C.6 9.4 0 11.6 0 14s.6 4.6 1.6 6.6l3.7-2.8z"/>
+                        <path fill="#34A853" d="M12 23c3.2 0 6-1.1 8-3l-3.7-2.9c-1.1.7-2.5 1.2-4.3 1.2-3.1 0-5.8-2.1-6.7-5l-3.7 2.8C3.5 20.4 7.4 23 12 23z"/>
+                    </svg>
+                </button>
+                <button type="button" class="btn-social" aria-label="Continuar con Discord">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="#5865F2">
+                        <path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3c-.2.4-.5.9-.6 1.3a18.3 18.3 0 0 0-5.6 0C9 3.9 8.8 3.4 8.6 3a19.8 19.8 0 0 0-4.9 1.4C.6 9-.2 13.5.2 17.9a20 20 0 0 0 6.1 3c.5-.7.9-1.4 1.3-2.1-.7-.3-1.4-.6-2-1 .2-.1.3-.3.5-.4a14.2 14.2 0 0 0 12 0l.5.4c-.6.4-1.3.7-2 1 .4.7.8 1.4 1.3 2.1a20 20 0 0 0 6.1-3c.5-5.1-.8-9.5-3.7-13.5zM8.5 15.2c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4c1.2 0 2.2 1.1 2.2 2.4s-1 2.4-2.2 2.4zm7 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4c1.2 0 2.2 1.1 2.2 2.4s-1 2.4-2.2 2.4z"/>
+                    </svg>
+                </button>
+            </div>
+
+            <p class="register-text">
+                ¿No tienes una cuenta? <a href="#">Regístrate aquí</a>
+            </p>
+        </div>
+    </main>
+    <script>
+    const form = document.querySelector('#login-form');
+
+    form.addEventListener('submit', (evento) => {
+        evento.preventDefault(); // Evita que la página se recargue sola
+        
+        // Cambia "dashboard.html" por el nombre real de tu otro archivo HTML
+        window.location.href = "index.html";
+    });
+</script>
+</body>
+</html>

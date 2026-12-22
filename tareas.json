@@ -1,0 +1,28 @@
+{
+    "tareas": [
+        {
+            "id": 1,
+            "titulo": "Aprender React",
+            "hecho": false,
+            "fecha": "Hoy"
+        },
+        {
+            "id": 2,
+            "titulo": "Mejorar en Javascript",
+            "hecho": false,
+            "fecha": "Hoy"
+        },
+        {
+            "id": 3,
+            "titulo": "Estudiar HTML y CSS",
+            "hecho": false,
+            "fecha": "Hoy"
+        },
+        {
+            "id": 4,
+            "titulo": "Aprender JSON",
+            "hecho": false,
+            "fecha": "Hoy"
+        }
+    ]
+}

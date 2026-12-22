@@ -1,0 +1,189 @@
+:root {
+    --bg: #0f0a1f;
+    --surface: #1a1330;
+    --primary: #7c3aed;
+    --text: #f5f3ff;
+    --text-muted: #a8a0c4;
+    --radius: 8px;
+    --space: 16px;
+}
+
+/* CONFIGURACION INICIAL */
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+/* CONFIGURACION PRINCIPAL */
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    display: flex;
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: var(--surface);
+    padding: var(--space);
+}
+
+.logo {
+    max-width: 100%;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+nav a {
+    display: block;
+    color: var(--text-muted);
+    text-decoration: none;
+    border-radius: var(--radius);
+    padding: 10px 14px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+    color: var(--text);
+    background: rgba(124, 58, 237, 0.2);
+}
+
+nav a.active {
+    color: var(--text);
+    background: var(--primary);
+}
+
+/* CONTENIDO PRINCIPAL */
+.content {
+    flex: 1;
+    padding: 32px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+/* TARJETAS */
+.card {
+    background: var(--surface);
+    padding: 20px;
+    border-radius: var(--radius);
+    border: 1px solid rgba(124, 58, 237, 0.3);
+}
+
+/*JERARQUIA DE TARJETAS*/
+.card h2 {
+    margin-bottom: 4px;
+}
+
+.stats .card p {
+    color: var(--text-muted);
+}
+
+h1 {
+    margin-bottom: 4px;
+}
+
+/* ESTADISTICAS */
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space);
+}
+
+/* TAREAS */
+.tasks {
+    margin-top: var(--space);
+}
+
+.filters {
+    display: flex;
+    gap: 8px;
+    margin: var(--space) 0;
+}
+
+.tasks ul {
+    list-style: none;
+    padding: 0;
+}
+
+.tasks li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid;
+}
+
+.task-label {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.badge {
+    background: rgba(124, 58, 237, 0.2);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+}
+.task-done {
+    text-decoration: line-through;
+    color: var(--text-muted);
+}
+
+/* BOTONES */
+button {
+    border: none;
+    background: transparent;
+    color: var(--text-muted);
+    border-radius: var(--radius);
+    padding: 8px 14px;
+    cursor: pointer;
+    font: inherit;
+    transition: background 0.2s, color 0.2s;
+}
+
+button:hover {
+    background: rgba(124, 58, 237, 0.2);
+    color: var(--text);
+}
+
+.filter-active {
+    background: var(--primary);
+    color: var(--text);
+}
+
+/*SECCION DE AGREGAR TAREAS*/
+
+.task-form {
+    display: flex;
+    margin: var(--space) 0;
+    gap: var(--space);
+    
+    
+}
+
+.task-form input {
+    flex: 1;
+    background: var(--bg);
+    color: var(--text);
+    padding: 10px 14px;
+    border-radius: var(--radius);
+    border: 1px solid rgba(124, 58, 237, 0.3);
+    font-family: inherit;
+}
+
+.add-task {
+    background: var(--primary);
+    color: var(--text);
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>TaskPro</title>
+</head>
+<body>
+    <aside class="sidebar">
+        <img src="img/logo.png" class="logo" alt="logo de TaskPro">
+        <nav>
+            <a href="#" class="active">Inicio</a>
+            <a href="#">Mis Tareas</a>
+            <a href="#">Logros</a>
+            <a href="#">Perfil</a>
+            <a href="login.html">Cerrar Sesión</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>¡Bienvenido Usuario!</h1>
+        <p class="subtitle">Sigamos Avanzando en tus metas</p>
+
+        <section class="stats">
+            <article class="card">
+                <h2>Nivel 5</h2>
+                <p>productividad Legendaria</p>
+            </article>
+
+            <article class="card">
+                <h2>Racha Actual</h2>
+                <p>7 Días</p>
+            </article>
+
+            <article class="card">
+                <h2>Tu Meta</h2>
+                <p>80%</p>
+            </article>
+        </section>
+
+        <section class="tasks card">
+            <h2>Tus Tareas</h2>
+
+            <form class="task-form">
+                <input type="text" id="task-input" placeholder="Ej: Organizar cama">
+                <button type="submit" class="add-task">Agregar</button>
+            </form>
+
+            <div class="filters">
+                <button type="button" class="filter-active">Todas</button>
+                <button type="button">Pendientes</button>
+                <button type="button">En Proceso</button>
+                <button type="button">Completadas</button>
+            </div>
+
+            <ul class="task-list">
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
